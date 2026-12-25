@@ -31,12 +31,12 @@ ESCOLHA O IDIOMA ---- CHOOSE LANGUAGUE
 
 - [Sobre o projeto](#-sobre-o-projeto)
 - [Documentação Técnica](#documentação-técnica-do-projeto)
-- [Tecnologias](#-tecnologias)
-- [Instalação](#-instalação)
-- [Como usar](#-como-usar)
-- [Estrutura do projeto](#-estrutura-do-projeto)
+- [Tecnologias](#tecnologias)
+- [Instalação](#instalação)
+- [Como usar](#como-usar)
+- [Estrutura do projeto](#estrutura-do-projeto)
 - [Limitações](#-limitações-conhecidas)
-- [Licença](#-licença)
+- [Licença](#licença)
 
 ## 📖 Sobre o projeto
 
