@@ -1,4 +1,4 @@
-ESCOLHA O IDIOMA ---- CHOOSE LANGUAGUE 
+ESCOLHA O IDIOMA ---- CHOOSE LANGUAGUE      
 [🇧🇷 Português](https://github.com/Daniel-Merquiades/Inteligencia_Artificial_Escolar) -- [🇺🇸 English](https://github.com/Daniel-Merquiades/IAE_Readme.us)
 
 
