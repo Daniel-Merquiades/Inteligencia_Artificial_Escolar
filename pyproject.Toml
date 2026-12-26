@@ -3,18 +3,22 @@ name = "project-school"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Daniel-Merquiades",email = "danielmbraz04@gmail.com"}
+    {name = "Daniel-Merquiades",email = "x"}
 ]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "matplotlib (>=3.10.9,<4.0.0)",
-    "pandas (>=3.0.2,<4.0.0)",
-    "scikit-learn (>=1.8.0,<2.0.0)",
-    "streamlit (>=1.57.0,<2.0.0)",
-    "speechrecognition (>=3.16.1,<4.0.0)",
-    "pyttsx3 (>=2.99,<3.0)",
-    "numpy (>=2.4.4,<3.0.0)"
+    "speechrecognition(>=3.16.1,<4.0.0)",
+    "sounddevice(>=0.5.5,<1.0.0)",
+    "numpy(>=2.4.4,<3.0.0)",
+    "gtts(>=2.5.4,<3.0.0)",
+    "playsound(==1.2.2)",
+    "scikit-learn(>=1.9.0,<2.0.0)",
+    "pyserial(>=3.5,<4.0)",
+    "keyboard(>=0.13.5,<1.0.0)",
+    "miniaudio(>=1.71,<2.0.0)",
+    "flask(>=3.1.3,<4.0.0)",
+    "flask-cors(>=6.0.5,<7.0.0)"
 ]
 
 [tool.poetry]
